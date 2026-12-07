@@ -657,12 +657,12 @@
     "@babel/helper-plugin-utils" "^7.29.7"
 
 "@babel/plugin-transform-modules-commonjs@^7.14.5", "@babel/plugin-transform-modules-commonjs@^7.29.14":
-  version "7.29.14"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-modules-commonjs/-/plugin-transform-modules-commonjs-7.29.14.tgz#9cd318d1c4c9badcf352f33be84e7754414ca43e"
-  integrity sha512-mbv2yy5dqP6e3DbusCx+5AypXkFbyJD/JhG4/XhA+BIADOw5o7W+X0ewSp/h3w7gRL3oR5yny2/K8ljiydj4uA==
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-modules-commonjs/-/plugin-transform-modules-commonjs-7.29.17.tgz#9293f32af4325556a5417b9203e45399f3789996"
+  integrity sha512-pm8Y/ei0BNKnQDlgBxt1Gdh6nD+ulWB0xooAADgiT8TTXXPxDzU93F2OraEfei2s2X0UFvFExc4Ag9A5GE4XWQ==
   dependencies:
-    "@babel/helper-module-transforms" "^7.29.14"
-    "@babel/helper-plugin-utils" "^7.29.7"
+    "@babel/helper-module-transforms" "^7.29.17"
+    "@babel/helper-plugin-utils" "^7.29.17"
 
 "@babel/plugin-transform-modules-systemjs@^7.29.8":
   version "7.29.8"
